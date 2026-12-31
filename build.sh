@@ -47,6 +47,11 @@ cd output
 cd ..
 echo "Generated rootfs and rootiso"
 
+# copy licenses into rootiso
+if [[ ! -d "licenses" ]]; then
+    cp -r licenses output/rootiso/
+fi
+
 # copy grub config into the rootiso grub directory
 cp grub.cfg output/rootiso/boot/grub/
 echo "Copied grub.cfg"
