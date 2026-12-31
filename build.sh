@@ -99,4 +99,4 @@ grub-mkrescue -o $ISO_NAME output/rootiso
 
 echo "Done!"
 echo "To run in qemu, run:"
-echo "qemu-system-x86_64 -enable-kvm -m 512M -cdrom sentri-linux-0.2.0.iso -serial mon:stdio -nographic"
+echo "qemu-system-x86_64 -enable-kvm -m 512M -cdrom $ISO_NAME -serial mon:stdio -nographic"
