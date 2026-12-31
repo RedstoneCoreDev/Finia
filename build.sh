@@ -2,6 +2,13 @@
 
 set -eu
 
+if [ "$#" -lt 1 ] || [ -z "$1" ]; then
+    echo "Error: Missing version. Usage: ./build.sh <version>" >&2
+    exit 1
+fi
+VERSION="$1"
+ISO_NAME="sentri-linux-{$version}-x86_64.iso"
+
 # check if all needed files exist
 NEEDED_FILES="grub.cfg vmlinuz"
 MISSING=0
@@ -88,7 +95,7 @@ cp vmlinuz output/rootiso/boot/vmlinuz
 echo "Copied vmlinuz into rootiso"
 
 echo "Generating iso..."
-grub-mkrescue -o sentri-linux-0.2.0.iso output/rootiso
+grub-mkrescue -o $ISO_NAME output/rootiso
 
 echo "Done!"
 echo "To run in qemu, run:"
