@@ -7,7 +7,7 @@ if [ "$#" -lt 1 ] || [ -z "$1" ]; then
     exit 1
 fi
 VERSION="$1"
-ISO_NAME="sentri-linux-{$VERSION}-x86_64.iso"
+ISO_NAME="sentri-linux-$VERSION-x86_64.iso"
 
 # check if all needed files exist
 NEEDED_FILES="grub.cfg vmlinuz"
