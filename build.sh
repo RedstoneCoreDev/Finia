@@ -48,7 +48,7 @@ cd ..
 echo "Generated rootfs and rootiso"
 
 # copy licenses into rootiso
-if [[ ! -d "licenses" ]]; then
+if [[ -d "licenses" ]]; then
     cp -r licenses output/rootfs/
 fi
 
