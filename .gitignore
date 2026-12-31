@@ -2,4 +2,4 @@ output/
 cache/
 grub.cfg
 vmlinuz
-sentri-linux-0.2.0.iso
+*.iso
